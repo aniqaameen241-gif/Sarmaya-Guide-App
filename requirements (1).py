@@ -15,12 +15,13 @@ Then launch the application with:
     streamlit run app.py
 """
 
-REQUIRED_PACKAGES = {
-    "streamlit": ">=1.35.0",
-    "numpy": ">=1.26.0",
-    "pandas": ">=2.0.0",
-    "plotly": ">=5.20.0",
-}
+REQUIRED_PACKAGES = 
+    
+streamlit>=1.35.0
+numpy>=1.26.0
+pandas>=2.0.0
+plotly>=5.20.0
+
 
 
 def print_install_command() -> None:
